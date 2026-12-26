@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ADS-352 PROJE SİTESİ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0f172a 0%, var(--primary) 100%);
+      color: #ffffff;
+      padding: 64px 20px 56px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.14);
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.05rem;
+      color: #dbeafe;
+      max-width: 600px;
+      margin: 0 auto 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      color: #f8fafc;
+    }
+
+    main {
+      max-width: 860px;
+      margin: -28px auto 48px;
+      padding: 0 20px;
+      display: grid;
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #eff6ff;
+    }
+
+    .card p {
+      color: var(--muted);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .info-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+
+    .info-list li {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .info-list strong {
+      color: var(--text);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 6px;
+    }
+
+    .tag {
+      background: #eff6ff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-outline {
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding: 0 20px 36px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.75rem;
+      }
+      .card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="avatar">UG</div>
+    <h1>Umut Güler</h1>
+    <p class="subtitle">Gazi Üniversitesi · Yönetim Bilişim Sistemleri 2. Sınıf Öğrencisi</p>
+    <span class="badge">Açık Kaynak Yazılım Geliştirme · Kişisel Web Sayfası</span>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Hakkımda</h2>
+      <p>
+        Merhaba, ben Umut Güler. Gazi Üniversitesi Yönetim Bilişim Sistemleri bölümünde 2. sınıf
+        öğrencisiyim. İş süreçleri ile bilgi teknolojilerinin kesiştiği alanlara ilgi duyuyor;
+        açık kaynak ekosistemini, web teknolojilerini ve veri odaklı karar alma süreçlerini
+        öğrenerek kendimi geliştiriyorum.
+      </p>
+    </section>
+
+    <div class="grid-2">
+      <section class="card">
+        <h2>Akademik Bilgiler</h2>
+        <ul class="info-list">
+          <li><strong>Üniversite:</strong> Gazi Üniversitesi</li>
+          <li><strong>Bölüm:</strong> Yönetim Bilişim Sistemleri</li>
+          <li><strong>Sınıf:</strong> 2. Sınıf</li>
+          <li><strong>Ders:</strong> Açık Kaynak Yazılım Geliştirme</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>İlgi Alanlarım</h2>
+        <div class="tags">
+          <span class="tag">Yönetim Bilişim Sistemleri</span>
+          <span class="tag">Açık Kaynak Yazılım</span>
+          <span class="tag">Web Teknolojileri (HTML &amp; CSS)</span>
+          <span class="tag">Veri Analizi</span>
+          <span class="tag">İş Süreçleri &amp; Dijitalleşme</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Bağlantılar</h2>
+      <p>
+        Bu web sayfası, Açık Kaynak Yazılım Geliştirme dersi kapsamında GitHub Pages kullanılarak
+        oluşturulmuş ve yayınlanmıştır.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/umutg09082007-del" target="_blank" rel="noopener">
+          GitHub Profilim
+        </a>
+        <a class="btn btn-outline" href="https://github.com/umutg09082007-del/umutg09082007-del.github.io" target="_blank" rel="noopener">
+          Proje Kaynak Kodları
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Umut Güler / ADS-352 · GitHub Pages ile barındırılmaktadır.
+  </footer>
+
+</body>
+</html>
